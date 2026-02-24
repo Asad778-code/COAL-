@@ -1,0 +1,140 @@
+# COAL Assignment 01  
+Computer Organization & Assembly Language (COAL)
+
+---
+
+## 📌 Overview
+
+This repository contains the solution and practice code for Assignment #01 of COAL.
+
+The assignment covers:
+
+1. Number System Conversion  
+2. CPU Registers  
+3. Fetch–Decode–Execute Cycle  
+4. 8086 Assembly Programs (EMU8086)
+
+---
+
+# 🔢 1️⃣ Number System Conversion
+
+## What is Number System Conversion?
+
+Number system conversion means converting a number from one base to another.
+
+Computers internally use **Binary (Base 2)** because digital circuits only understand:
+
+- 0 → OFF  
+- 1 → ON  
+
+Common number systems:
+
+- Decimal (Base 10)
+- Binary (Base 2)
+- Octal (Base 8)
+- Hexadecimal (Base 16)
+
+---
+
+## Example: Decimal to Binary
+
+Convert 25 (decimal) to binary.
+
+25 ÷ 2 = 12 remainder 1  
+12 ÷ 2 = 6 remainder 0  
+6 ÷ 2 = 3 remainder 0  
+3 ÷ 2 = 1 remainder 1  
+1 ÷ 2 = 0 remainder 1  
+
+Reading remainders from bottom to top:
+
+25 = 11001 (Binary)
+
+---
+
+## Assembly File:
+`decimal_to_binary.asm`
+
+This program:
+- Takes input from user
+- Converts decimal digit to binary
+- Displays 8-bit binary output
+- Uses registers and loop instruction
+
+---
+
+# 🧠 2️⃣ CPU Registers
+
+Registers are very small and very fast memory locations inside the CPU.
+
+They are used to:
+- Store data temporarily
+- Perform arithmetic operations
+- Hold memory addresses
+- Control program execution
+
+---
+
+## Important 8086 Registers Used
+
+| Register | Purpose |
+|----------|---------|
+| AX       | Accumulator (main arithmetic register) |
+| AL       | Lower 8-bit of AX |
+| BL       | General purpose register |
+| CX       | Counter register (used in loops) |
+| DX       | Used for output operations |
+| PC       | Program Counter (conceptual in 8086) |
+| IR       | Instruction Register (conceptual) |
+
+---
+
+# 🔄 3️⃣ Fetch – Decode – Execute Cycle
+
+This is how CPU runs instructions:
+
+1. Fetch → Get instruction from memory  
+2. Decode → Understand what instruction says  
+3. Execute → Perform operation  
+
+Example:
+
+MOV AL, 5  
+MOV BL, 3  
+ADD AL, BL  
+
+Execution:
+- Fetch instruction
+- Decode ADD
+- Execute addition
+- Store result in AL
+
+---
+
+# 🖥 4️⃣ Assembly Program – Register Addition
+
+File: `register_addition.asm`
+
+This program:
+- Stores 5 in AL
+- Stores 3 in BL
+- Adds both
+- Displays result
+
+Registers Used:
+- AL → Holds result
+- BL → Second operand
+- DX → Displays message
+- AH → DOS interrupt function
+
+---
+
+# 🛠 Tools Used
+
+- EMU8086 (8086 Emulator)
+- GitHub for version control
+- MS Word for documentation
+
+---
+
+# 📂 Repository Structure
